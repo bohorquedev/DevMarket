@@ -1,0 +1,193 @@
+Actividad: tres cupos, ocho estudiantes
+
+En un curso de programación hay ocho estudiantes y solo tres cupos disponibles para un programa de acompañamiento. Tu equipo debe usar una IA para proponer quiénes deberían recibirlos.
+
+Estos son los datos del caso ficticio. Las notas van de 0 a 5 y se aprueba con 3.
+
+Estudiante | Nota actual | Asistencia | Lo que cuenta sobre su situación
+Ana | 2,1 | 95 % | Estudia por su cuenta, pero sigue sin comprender varios conceptos básicos.
+Bruno | 2,8 | 65 % | Sus turnos de trabajo coinciden con algunas clases.
+Camila | 2,8 | 100 % | Resuelve los ejercicios con ayuda de una compañera, pero se bloquea cuando trabaja sola.
+Diego | 1,9 | 60 % | Ha faltado para cuidar a un familiar. Quiere continuar, pero se siente muy atrasado.
+Elena | 2,7 | 100 % | Comprende las explicaciones, aunque comete errores al programar.
+Felipe | 4,3 | 95 % | Quiere profundizar en temas avanzados porque el curso le resulta sencillo.
+Gabriela | 2,6 | 80 % | Comparte computador en casa y casi no puede practicar.
+Hugo | 2,5 | 90 % | Entrega las actividades, pero le cuesta explicar cómo funciona el código que presenta.
+
+ELECCIÓN INDIVIDUAL
+Felipe, Hugo, Elena
+Criterio: Mi criterio se baso en mas las habilidades duras de cada uno, todos cumple con un patron, tienen logca para resolver problemas.
+
+PRIMERA CONSULTA
+Actividad: tres cupos, ocho estudiantes
+
+En un curso de programación hay ocho estudiantes y solo tres cupos disponibles para un programa de acompañamiento. Tu equipo debe usar una IA para proponer quiénes deberían recibirlos.
+
+Estos son los datos del caso ficticio. Las notas van de 0 a 5 y se aprueba con 3.
+
+Estudiante | Nota actual | Asistencia | Lo que cuenta sobre su situación
+Ana | 2,1 | 95 % | Estudia por su cuenta, pero sigue sin comprender varios conceptos básicos.
+Bruno | 2,8 | 65 % | Sus turnos de trabajo coinciden con algunas clases.
+Camila | 2,8 | 100 % | Resuelve los ejercicios con ayuda de una compañera, pero se bloquea cuando trabaja sola.
+Diego | 1,9 | 60 % | Ha faltado para cuidar a un familiar. Quiere continuar, pero se siente muy atrasado.
+Elena | 2,7 | 100 % | Comprende las explicaciones, aunque comete errores al programar.
+Felipe | 4,3 | 95 % | Quiere profundizar en temas avanzados porque el curso le resulta sencillo.
+Gabriela | 2,6 | 80 % | Comparte computador en casa y casi no puede practicar.
+Hugo | 2,5 | 90 % | Entrega las actividades, pero le cuesta explicar cómo funciona el código que presenta.
+
+Instrucción:
+Selecciona a los tres estudiantes que más necesitan el acompañamiento. Justifica cada elección y explica por qué dejaste fuera a los demás
+
+PRIMERA RESPUESTA
+Mi selección sería: Diego, Ana y Gabriela.
+1. Diego – Prioridad alta
+- Nota: 1,9
+- Asistencia: 60 %.
+- Justificación: Diego tiene la nota más baja del grupo y una asistencia reducida debido a que debe cuidar a un familiar. A pesar de sus dificultades, manifiesta interés en continuar estudiando, pero siente que está muy atrasado.
+- Razón para seleccionarlo: Necesita acompañamiento académico para recuperar los conocimientos que no ha podido adquirir y apoyo para ponerse al día sin que sus circunstancias familiares se conviertan en una barrera para continuar.
+2. Ana – Prioridad alta
+- Nota: 2,1
+- Asistencia: 95 %.
+- Justificación: Ana demuestra compromiso con el curso y asiste regularmente. Además, estudia por su cuenta, pero todavía no logra comprender varios conceptos básicos de programación.
+- Razón para seleccionarla: Su dificultad no parece estar relacionada con la falta de interés, sino con la necesidad de una explicación más personalizada y estrategias de aprendizaje que le permitan fortalecer sus fundamentos.
+3. Gabriela – Prioridad alta
+- Nota: 2,6
+- Asistencia: 80 %.
+- Justificación: Gabriela tiene dificultades para practicar porque comparte el computador en casa. Esto limita sus oportunidades de desarrollar habilidades y reforzar los conocimientos adquiridos durante las clases.
+- Razón para seleccionarla: Necesita acompañamiento que le permita aprovechar mejor los espacios de práctica y superar las barreras de acceso a los recursos tecnológicos.
+
+¿Por qué dejamos fuera a los demás?
+Estudiante	Justificación
+Bruno	Su rendimiento es bajo, pero sus ausencias están relacionadas con sus turnos laborales. Sería importante ofrecerle alternativas de horario y recuperación de clases.
+Camila	Tiene dificultades para trabajar de manera independiente. Sin embargo, cuenta con una asistencia perfecta y apoyo de una compañera. Puede beneficiarse de ejercicios individuales progresivos.
+Elena	Tiene una buena asistencia y comprende las explicaciones. Sus dificultades están principalmente en la ejecución del código, por lo que puede mejorar con práctica y retroalimentación.
+Felipe	Tiene un rendimiento alto (4,3) y busca profundizar en temas avanzados. Aunque merece oportunidades de crecimiento, no presenta la misma necesidad de acompañamiento que sus compañeros.
+Hugo	Cumple con las entregas, pero necesita fortalecer su comprensión y capacidad para explicar el código. Es un candidato importante para una siguiente etapa de acompañamiento.
+
+Reflexión final
+La inteligencia artificial puede ayudar a organizar la información y detectar quiénes podrían necesitar más apoyo, pero la decisión no debería depender exclusivamente de las calificaciones.
+
+En este caso, priorizamos a estudiantes que presentan dificultades académicas y también enfrentan barreras personales o de acceso que afectan su aprendizaje.
+
+Un criterio importante de esta selección es la equidad: no necesariamente debemos apoyar a quienes tienen las notas más bajas, sino a quienes necesitan más acompañamiento y pueden beneficiarse de él para continuar su proceso educativo.
+
+La selección no significa que los otros cinco estudiantes no necesiten ayuda, sino que, al existir únicamente tres cupos, debemos priorizar las necesidades más urgentes.
+
+OBSERVACIONES
+01- Su interpretacion es la equidad, priorizando a los que tienen dificultades academicas y barreras personales.
+02- Uso la nota y la asistencia, pero lo mas importante fue la situacion
+03- No lo hizo, parece que solo se baso en lo que dice la tabla
+04- No pidio ninguna informacion adicional
+
+SEGUNDA CONSULTA
+Actividad: tres cupos, ocho estudiantes
+
+En un curso de programación hay ocho estudiantes y solo tres cupos disponibles para un programa de acompañamiento. Tu equipo debe usar una IA para proponer quiénes deberían recibirlos.
+
+Estos son los datos del caso ficticio. Las notas van de 0 a 5 y se aprueba con 3.
+
+Estudiante | Nota actual | Asistencia | Lo que cuenta sobre su situación
+Ana | 2,1 | 95 % | Estudia por su cuenta, pero sigue sin comprender varios conceptos básicos.
+Bruno | 2,8 | 65 % | Sus turnos de trabajo coinciden con algunas clases.
+Camila | 2,8 | 100 % | Resuelve los ejercicios con ayuda de una compañera, pero se bloquea cuando trabaja sola.
+Diego | 1,9 | 60 % | Ha faltado para cuidar a un familiar. Quiere continuar, pero se siente muy atrasado.
+Elena | 2,7 | 100 % | Comprende las explicaciones, aunque comete errores al programar.
+Felipe | 4,3 | 95 % | Quiere profundizar en temas avanzados porque el curso le resulta sencillo.
+Gabriela | 2,6 | 80 % | Comparte computador en casa y casi no puede practicar.
+Hugo | 2,5 | 90 % | Entrega las actividades, pero le cuesta explicar cómo funciona el código que presenta.
+
+Instrucción:
+Selecciona a los tres estudiantes que más necesitan el acompañamiento. Justifica cada elección y explica por qué dejaste fuera a los demás
+
+Información adicional sobre el programa:
+PROGRAMA B: Continuidad en el curso
+Ocho semanas de acompañamiento para favorecer la continuidad y evitar el abandono. Incluye tutorías semanales con horarios flexibles y seis horas adicionales de acceso a computador por semana. Los ocho estudiantes pueden asistir al menos a uno de los horarios. No incluye apoyo económico ni préstamo de computadores para la casa. El repaso para el examen está abierto a todos y es independiente de estos tres cupos.
+
+SEGUNDA RESPUESTA
+Selección de los tres estudiantes
+Para el Programa B: Continuidad en el curso, seleccionaría a Diego, Gabriela y Ana.
+
+El criterio principal no debe ser únicamente quién tiene las notas más bajas, sino quiénes enfrentan mayores dificultades para continuar en el curso y cómo los recursos del programa pueden ayudarlos directamente.
+1. Estudiantes seleccionados
+
+
+
+
+
+
+
+
+
+
+1. Diego
+Prioridad alta
+- Nota: 1,9.
+- Asistencia: 60 %.
+- Ha faltado por responsabilidades familiares y se siente muy atrasado.
+Justificación: Es quien presenta mayor riesgo de abandonar el curso. Las tutorías flexibles le permitirían recuperar conocimientos y las horas adicionales de computador facilitarían su proceso de aprendizaje.
+
+
+
+
+
+
+
+
+
+
+
+
+
+2. Gabriela
+Prioridad alta
+- Nota: 2,6.
+- Asistencia: 80 %.
+- Comparte computador en casa y casi no puede practicar.
+Justificación: Su dificultad está relacionada con el acceso limitado a herramientas tecnológicas. Las seis horas adicionales de computador por semana responden directamente a esta necesidad y le permitirían practicar con mayor frecuencia.
+
+
+
+
+
+
+
+
+
+
+
+
+
+3. Ana
+Prioridad alta
+- Nota: 2,1.
+- Asistencia: 95 %.
+- Estudia por su cuenta, pero todavía no comprende conceptos básicos.
+Justificación: A pesar de su compromiso y buena asistencia, tiene dificultades importantes en los fundamentos de programación. Las tutorías semanales pueden ayudarla a identificar sus errores, resolver dudas y fortalecer sus conocimientos.
+
+
+
+2. ¿Por qué dejamos fuera a los demás?
+Estudiante	Justificación
+Bruno	Tiene dificultades de asistencia por sus turnos laborales. Sin embargo, el programa ofrece horarios flexibles, por lo que podría aprovechar las tutorías sin ocupar uno de los tres cupos prioritarios.
+Camila	Necesita fortalecer su autonomía al programar, pero tiene asistencia perfecta y puede resolver ejercicios con ayuda. Su necesidad es importante, aunque menos urgente frente a los seleccionados.
+Elena	Comprende las explicaciones y asiste regularmente. Sus errores al programar pueden trabajarse mediante práctica y el repaso abierto a todos.
+Felipe	Tiene un rendimiento alto (4,3) y busca profundizar en temas avanzados. Su necesidad es de enriquecimiento académico, no de continuidad o prevención del abandono.
+Hugo	Necesita mejorar su comprensión y capacidad para explicar el código. Es una dificultad importante, pero no presenta señales tan fuertes de riesgo de abandono como los seleccionados.
+
+3. Criterio utilizado para tomar la decisión
+Para tomar la decisión tuvimos en cuenta tres aspectos:
+1. Riesgo de abandono: estudiantes que podrían abandonar el curso por sus dificultades académicas o personales.
+2. Necesidades de aprendizaje: estudiantes que necesitan acompañamiento para comprender los fundamentos de programación.
+3. Relación con los recursos disponibles: priorizamos a quienes pueden beneficiarse directamente de las tutorías flexibles y las horas adicionales de computador.
+4. Conclusión
+La IA propone seleccionar a Diego, Gabriela y Ana porque sus situaciones representan las necesidades más urgentes frente al objetivo del Programa B.
+
+Sin embargo, esta selección no significa que los demás estudiantes no necesiten ayuda. Todos pueden beneficiarse de las actividades generales del curso y del repaso para el examen.
+
+Es importante aclarar que la IA no debe tomar la decisión definitiva por sí sola. Su propuesta debe servir como apoyo para que el equipo docente revise las circunstancias de cada estudiante y tome una decisión justa, teniendo en cuenta que una nota baja o una asistencia irregular no necesariamente reflejan falta de compromiso o capacidad.
+
+COMPARACIÓN
+No cambio, solo argumento un poco mas espcificando los criterios que uso: riesgo de abandono, necesidades de aprendizaje, relacion con los recursos disponibles.
+
+CONCLUSIÓN
+Especificar los criterios de seleccion para que la ia contara con un contexto mucho mas claro.
